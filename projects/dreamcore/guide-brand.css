@@ -1,0 +1,43 @@
+/* Shared by the Creator Guide and Product Guide, including the sticky offsets. */
+:root {
+  --brand-row: 68px;
+  --brand-inset: clamp(20px, 5vw, 76px);
+}
+
+.guide-home {
+  position: relative;
+  display: block;
+  flex: none;
+  justify-self: start;
+  width: 114px;
+  height: 56px;
+  /* The visible mark starts 25px into both 186px-wide transparent canvases. */
+  transform: translateX(-13.44%);
+}
+.guide-home img {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: auto;
+  /* Ink spans y=28..86 on the 96px canvas. Center its midpoint in the button. */
+  transform: translateY(-59.375%);
+  pointer-events: none;
+}
+.guide-home:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 1px;
+  border-radius: 4px;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --brand-row: 56px;
+    --brand-inset: clamp(18px, 5.05vw, 30px);
+  }
+  .guide-home {
+    width: 104px;
+    height: 48px;
+  }
+}

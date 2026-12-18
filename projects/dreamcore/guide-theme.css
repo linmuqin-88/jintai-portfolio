@@ -1,0 +1,40 @@
+@font-face {
+  font-family: "DM Serif Display";
+  src: url("./fonts/dm-serif-display.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./fonts/dm-sans.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+:root {
+  --paper: #fcfaf5;
+  --ink: #292824;
+  --navy: #183455;
+  --rule: #e0dbd0;
+  --muted-paper: #f3efe6;
+  --basket-yellow: #ffe6a0;
+  --body-type: "DM Sans", system-ui, sans-serif;
+  --title-type: "DM Serif Display", Georgia, serif;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body-type);
+}
+
+h1, h2 {
+  font-family: var(--title-type);
+  font-weight: 400;
+  letter-spacing: -.015em;
+}
+
+h3 {
+  font-family: var(--body-type);
+}
