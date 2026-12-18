@@ -269,6 +269,9 @@ a:focus-visible .fl-rt{background:var(--fl-acc)}
 @media (prefers-reduced-motion:reduce){.fl-k,.fl-img{transition:none!important;transform:none!important}}
 @media (max-width:600px){.fl-code,.fl-empty,.fl-rt{font-size:14px}}
 
+.web-work{min-width:0}
+.web-meta{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.web-meta .text-link{flex:none}
 .grid-2 .post{width:100%;max-width:min(440px,max(285px,calc(56.25svh - 74px)));justify-self:start}
 @media(max-width:767px){.grid-2 .post{justify-self:center}.display{font-size:clamp(38px,10.8vw,54px)}}
 @media(min-width:768px){.grid-0 .post{width:100%;max-width:445px}.grid-2{align-self:flex-start}}
